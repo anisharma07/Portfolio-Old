@@ -1,0 +1,222 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Russo+One&display=swap");
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.social-links {
+  width: 20px;
+  height: 20px;
+}
+
+.my-sidebar-svg {
+  width: 25px;
+  height: 25px;
+  transition: all 0.3s ease;
+}
+
+.social-links-div a {
+  padding: 10px;
+  background-color: #212431;
+  border-radius: 50%;
+  transition: 0.3s all ease;
+}
+
+.social-links-div a:hover {
+  background-color: #f68651;
+  transform: scale(1.1);
+}
+
+.sidebar-line-hover:hover .underline-effect {
+  width: 100%;
+}
+.sidebar-line-hover:hover .underline-effect-2 {
+  width: 100%;
+}
+
+.underline-effect {
+  position: absolute;
+  background-color: white;
+  bottom: -8px;
+  left: 0px;
+  width: 0;
+  height: 2px;
+  transition: all 0.2s ease-in-out;
+}
+.underline-effect-2 {
+  background-color: #131010;
+}
+
+.type-writer {
+  position: absolute;
+  background-color: #f68651;
+  bottom: -10px;
+  left: 40px;
+  width: 80%;
+  height: 2px;
+  transition: all 0.2s ease-in-out;
+}
+
+/* sidelink-icons hover effect */
+.sidebar-line-hover:hover .path-fill-color path {
+  fill: #f68651;
+  transition: all 0.5s ease;
+}
+
+.sidebar-line-hover:hover .path-stroke-color path {
+  stroke: #f68651;
+  transition: all 0.5s ease;
+}
+
+.sidebar-line-hover:hover .sidebar-skills rect {
+  stroke: #f68651;
+  transition: all 0.5s ease;
+}
+
+.sidebar-line-hover:hover .sidebar-skills line {
+  stroke: #f68651;
+  transition: all 0.5s ease;
+}
+
+/* minor fixes */
+.sidebar-skills,
+.sidebar-home {
+  padding: 1px;
+}
+
+.link {
+  padding: 2px;
+}
+
+.sidebar-line-hover:hover {
+  color: #f5f5f5;
+}
+
+.active div {
+  color: #f5f5f5;
+}
+
+.active div:hover {
+  color: #f68651;
+}
+
+.active .underline-effect {
+  background-color: #f68651;
+  width: 100%;
+}
+.active .underline-effect-2 {
+  background-color: #f68651;
+}
+
+.active .path-fill-color path {
+  fill: #f68651;
+}
+
+.active .path-stroke-color path {
+  stroke: #f68651;
+}
+
+.active .sidebar-skills rect {
+  stroke: #f68651;
+}
+
+.active .sidebar-skills line {
+  stroke: #f68651;
+}
+.remove-at-top {
+  display: none;
+}
+.arrow-bullet {
+  width: 30px;
+  height: 20px;
+}
+
+.yo-yo-menu {
+  width: 12px;
+  height: 12px;
+  transition: all 0.3s ease;
+}
+
+.contact-info-div svg path {
+  transition: all 0.5s ease;
+}
+.contact-info-div svg circle {
+  transition: all 0.5s ease;
+}
+.contact-info-div:hover svg circle {
+  fill: #f68651;
+  transition: all 0.5s ease;
+}
+.contact-info-div:hover .contact-icon path {
+  fill: #ffffff;
+  transition: all 0.5s ease;
+}
+.contact-info-div:hover .contact-icon-location path {
+  stroke: #ffffff;
+  transition: all 0.5s ease;
+}
+
+.badges {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+
+.badges img {
+  height: 25px; /* Adjust size */
+}
+.create-button.hide {
+  transform: translateX(-50%) translateY(100%);
+  opacity: 0;
+}
+
+/* HTML: <div class="loader"></div> */
+.loader {
+  width: 20px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  border: 3px solid #0000;
+  border-right-color: #ffffff97;
+  position: relative;
+  animation: l24 1s infinite linear;
+}
+.loader:before,
+.loader:after {
+  content: "";
+  position: absolute;
+  inset: -8px;
+  border-radius: 50%;
+  border: inherit;
+  animation: inherit;
+  animation-duration: 2s;
+}
+.loader:after {
+  animation-duration: 4s;
+}
+@keyframes l24 {
+  100% {
+    transform: rotate(1turn);
+  }
+}
+
+@media (width<=640px) {
+  .type-writer {
+    width: 80%;
+    left: 30px;
+  }
+}
+
+.scroll-to-top:hover .abc-svg {
+  top: 13px;
+  transform: scale(1.05);
+}
+.scroll-to-top:hover {
+  background-color: #ff9e71;
+  transition: all 0.2s ease;
+}
+
+.myCard:hover {
+  border-color: #f68651;
+  transition: all ease 0.5s;
+}
